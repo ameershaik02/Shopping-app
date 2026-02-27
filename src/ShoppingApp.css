@@ -1,0 +1,101 @@
+
+.productsDescription {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+    background-color: #dde8e7;
+}
+.product img {
+    width: 400px;
+}
+.product {
+    margin-top: 20px;
+    margin-left: 15px;
+    margin-right: 15px;
+    min-width: 280px;
+    padding: 40px;
+    border: 1px solid #ffd2c2;
+    border-radius: 8px;
+    display: flex;
+    flex: 1;
+    background-color:#fff ;
+    justify-content: center;
+    align-items: center;
+}
+.product:hover {
+    transform: translateY(-1%);
+    transition: 0.3s;
+}
+.addCart {
+    background-color: #fff;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 8px;
+}
+.addCart:hover {
+    background-color: #789a99;
+    transition: 0.3s;
+}
+.searchBar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+.searchBar input {
+    padding: 10px 350px;
+    border-radius: 8px;
+}
+.searchBar button {
+    padding: 10px 50px;
+    border-radius: 8px;
+    margin-left: 8px;
+    background-color: #fff;
+    cursor: pointer;
+}
+.searchBar button:hover {
+    transform: translateX(0.5%);
+    transition: 0.3s;
+}
+.img-btn {
+    background-image: url("./images/cart.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 40px;
+    height: 40px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    position: absolute;
+    right: 4%;
+}
+.searchBar img:hover {
+    transform: translateY(-5%);
+    transition: 0.3s;
+}
+.searchBar h4 {
+    position: absolute;
+    left: 2%;
+    color: #789a99;
+    font-size: 25px;
+}
+ProductCard .add-cart {
+    background-color: red;
+}
+.cart-item {
+    margin-top: 5px;
+}
+.remove-btn {
+    cursor: pointer;
+    background-color: orange;
+    color: #fff;
+    padding: 8px;
+    border-radius: 8px;
+}
+.remove-btn:hover {
+    background-color: red;
+    transition: 0.5s;
+}
